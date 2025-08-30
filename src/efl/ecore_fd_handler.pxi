@@ -96,7 +96,7 @@ cdef class FdHandler(object):
         self.kargs = kargs
         self._prepare_callback = None
         if self.obj == NULL:
-            if not isinstance(fd, (int, long)):
+            if not isinstance(fd, int):
                 try:
                     fd = fd.fileno()
                 except AttributeError:

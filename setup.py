@@ -237,7 +237,6 @@ if {'build', 'build_ext', 'install', 'bdist', 'bdist_wheel', 'sdist'} & set(sys.
                 # 'c_string_encoding': 'utf-8',
                 'embedsignature': True,
                 'binding': True,
-                'language_level': 2,
             }
         )
 

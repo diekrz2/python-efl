@@ -130,10 +130,10 @@ cdef class Rect(object):
                         self.y0 = self.y1 - self._h
 
         self.x1 = self.x0 + self._w
-        self.cx = self.x0 + self._w/2
+        self.cx = self.x0 + self._w//2
 
         self.y1 = self.y0 + self._h
-        self.cy = self.y0 + self._h/2
+        self.cy = self.y0 + self._h//2
 
     def __str__(self):
         return "%s(x=%d, y=%d, w=%d, h=%d)" % \
@@ -151,7 +151,7 @@ cdef class Rect(object):
         def __set__(self, int x):
             self.x0 = x
             self.x1 = x + self._w
-            self.cx = x + self._w/2
+            self.cx = x + self._w//2
 
     property left: # same as "x"
         """:type: int"""
@@ -161,7 +161,7 @@ cdef class Rect(object):
         def __set__(self, int x):
             self.x0 = x
             self.x1 = x + self._w
-            self.cx = x + self._w/2
+            self.cx = x + self._w//2
 
     property right:
         """:type: int"""
@@ -171,7 +171,7 @@ cdef class Rect(object):
         def __set__(self, int x):
             self.x0 = x - self._w
             self.x1 = x
-            self.cx = self.x0 + self._w/2
+            self.cx = self.x0 + self._w//2
 
     property center_x:
         """:type: int"""
@@ -179,7 +179,7 @@ cdef class Rect(object):
             return self.cx
 
         def __set__(self, int cx):
-            self.x0 = cx - self._w/2
+            self.x0 = cx - self._w//2
             self.x1 = self.x0 + self._w
             self.cx = cx
 
@@ -191,7 +191,7 @@ cdef class Rect(object):
         def __set__(self, int y):
             self.y0 = y
             self.y1 = y + self._h
-            self.cy = y + self._h/2
+            self.cy = y + self._h//2
 
     property top: # same as "y"
         """:type: int"""
@@ -201,7 +201,7 @@ cdef class Rect(object):
         def __set__(self, int y):
             self.y0 = y
             self.y1 = y + self._h
-            self.cy = y + self._h/2
+            self.cy = y + self._h//2
 
     property bottom:
         """:type: int"""
@@ -211,7 +211,7 @@ cdef class Rect(object):
         def __set__(self, int y):
             self.y0 = y - self._h
             self.y1 = y
-            self.cy = self.y0 + self._h/2
+            self.cy = self.y0 + self._h//2
 
     property center_y:
         """:type: int"""
@@ -219,7 +219,7 @@ cdef class Rect(object):
             return self.cy
 
         def __set__(self, int cy):
-            self.y0 = cy - self._h/2
+            self.y0 = cy - self._h//2
             self.y1 = self.y0 + self._h
             self.cy = cy
 
@@ -231,7 +231,7 @@ cdef class Rect(object):
         def __set__(self, int w):
             self._w = w
             self.x1 = self.x0 + w
-            self.cx = self.x0 + w/2
+            self.cx = self.x0 + w//2
 
     property width:
         """:type: int"""
@@ -241,7 +241,7 @@ cdef class Rect(object):
         def __set__(self, int w):
             self._w = w
             self.x1 = self.x0 + w
-            self.cx = self.x0 + w/2
+            self.cx = self.x0 + w//2
 
     property h:
         """:type: int"""
@@ -251,7 +251,7 @@ cdef class Rect(object):
         def __set__(self, int h):
             self._h = h
             self.y1 = self.y0 + h
-            self.cy = self.y0 + h/2
+            self.cy = self.y0 + h//2
 
     property height:
         """:type: int"""
@@ -261,7 +261,7 @@ cdef class Rect(object):
         def __set__(self, int h):
             self._h = h
             self.y1 = self.y0 + h
-            self.cy = self.y0 + h/2
+            self.cy = self.y0 + h//2
 
     property center:
         """:type: (int **x**, int **y**)"""
@@ -273,11 +273,11 @@ cdef class Rect(object):
 
             cx, cy = spec
 
-            self.x0 = cx - self._w/2
+            self.x0 = cx - self._w//2
             self.x1 = self.x0 + self._w
             self.cx = cx
 
-            self.y0 = cy - self._h/2
+            self.y0 = cy - self._h//2
             self.y1 = self.y0 + self._h
             self.cy = cy
 
@@ -292,11 +292,11 @@ cdef class Rect(object):
 
             self.x0 = x
             self.x1 = x + self._w
-            self.cx = x + self._w/2
+            self.cx = x + self._w//2
 
             self.y0 = y
             self.y1 = y + self._h
-            self.cy = y + self._h/2
+            self.cy = y + self._h//2
 
     property top_right:
         """:type: (int **x**, int **y**)"""
@@ -309,11 +309,11 @@ cdef class Rect(object):
 
             self.x0 = x - self._w
             self.x1 = x
-            self.cx = self.x0 + self._w/2
+            self.cx = self.x0 + self._w//2
 
             self.y0 = y
             self.y1 = y + self._h
-            self.cy = y + self._h/2
+            self.cy = y + self._h//2
 
     property bottom_left:
         """:type: (int **x**, int **y**)"""
@@ -326,11 +326,11 @@ cdef class Rect(object):
 
             self.x0 = x
             self.x1 = x + self._w
-            self.cx = x + self._w/2
+            self.cx = x + self._w//2
 
             self.y0 = y - self._h
             self.y1 = y
-            self.cy = self.y0 + self._h/2
+            self.cy = self.y0 + self._h//2
 
     property bottom_right:
         """:type: (int **x**, int **y**)"""
@@ -343,11 +343,11 @@ cdef class Rect(object):
 
             self.x0 = x - self._w
             self.x1 = x
-            self.cx = self.x0 + self._w/2
+            self.cx = self.x0 + self._w//2
 
             self.y0 = y - self._h
             self.y1 = y
-            self.cy = self.y0 + self._h/2
+            self.cy = self.y0 + self._h//2
 
     property pos:
         """:type: (int **x**, int **y**)"""
@@ -360,11 +360,11 @@ cdef class Rect(object):
 
             self.x0 = x
             self.x1 = x + self._w
-            self.cx = x + self._w/2
+            self.cx = x + self._w//2
 
             self.y0 = y
             self.y1 = y + self._h
-            self.cy = y + self._h/2
+            self.cy = y + self._h//2
 
     property size:
         """:type: (int **w**, int **h**)"""
@@ -377,11 +377,11 @@ cdef class Rect(object):
 
             self._w = w
             self.x1 = self.x0 + w
-            self.cx = self.x0 + w/2
+            self.cx = self.x0 + w//2
 
             self._h = h
             self.y1 = self.y0 + h
-            self.cy = self.y0 + h/2
+            self.cy = self.y0 + h//2
 
     property area:
         """:type: (int **w**, int **h**)"""

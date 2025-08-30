@@ -135,7 +135,7 @@ cdef class Canvas(Eo):
         """
         cdef int engine_id
 
-        if isinstance(method, (int, long)):
+        if isinstance(method, int):
             engine_id = method
         elif isinstance(method, unicode):
             method = PyUnicode_AsUTF8String(method)

@@ -1290,7 +1290,7 @@ def color_parse(desc, is_premul=None):
         else:
             raise ValueError("Invalid color description")
 
-    elif isinstance(desc, (int, long)):
+    elif isinstance(desc, int):
         c = desc
         a = (c >> 24) & 0xff
         r = (c >> 16) & 0xff

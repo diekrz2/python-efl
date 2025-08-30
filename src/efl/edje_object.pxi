@@ -1379,14 +1379,14 @@ cdef class Edje(Object):
                 raise TypeError("every element of data should be the "
                                 "same type '%s'" % item_type.__name__)
         head = data[0]
-        if isinstance(head, (int, long)):
+        if isinstance(head, int):
             self.message_send_int_set(id, data)
         elif isinstance(head, float):
             self.message_send_float_set(id, data)
         elif isinstance(head, str):
             if issubclass(item_type, str):
                 self.message_send_str_set(id, data)
-            elif item_type == int or item_type == long:
+            elif item_type == int:
                 if len(data) == 2:
                     self.message_send_str_int(id, head, second_item)
                 else:
@@ -1412,7 +1412,7 @@ cdef class Edje(Object):
 
         :raise TypeError: if data has no supported EdjeMessage counterpart.
         """
-        if isinstance(data, (long, int)):
+        if isinstance(data, int):
             self.message_send_int(id, data)
         elif isinstance(data, float):
             self.message_send_float(id, data)
@@ -1425,7 +1425,7 @@ cdef class Edje(Object):
                 self.message_send(id, data[0])
                 return
 
-            if not isinstance(data[0], (long, int, float, str)):
+            if not isinstance(data[0], (int, float, str)):
                 raise TypeError("invalid message list type '%s'" %
                                 type(data[0]).__name__)
 

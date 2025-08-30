@@ -924,7 +924,7 @@ cdef class Object(Eo):
             cdef int x, y, w
             x, y = spec
             evas_object_geometry_get(self.obj, NULL, NULL, &w, NULL)
-            evas_object_move(self.obj, x - w/2, y)
+            evas_object_move(self.obj, x - w//2, y)
 
     def top_center_get(self):
         cdef int x, y, w
@@ -933,7 +933,7 @@ cdef class Object(Eo):
     def top_center_set(self, int x, int y):
         cdef int w
         evas_object_geometry_get(self.obj, NULL, NULL, &w, NULL)
-        evas_object_move(self.obj, x - w/2, y)
+        evas_object_move(self.obj, x - w//2, y)
 
     property top_right:
         """Object's top-right corner coordinates.
@@ -970,13 +970,13 @@ cdef class Object(Eo):
         def __get__(self): # replicated to avoid performance hit
             cdef int x, y, h
             evas_object_geometry_get(self.obj, &x, &y, NULL, &h)
-            return (x, y + h/2)
+            return (x, y + h//2)
 
         def __set__(self, spec):
             cdef int x, y, h
             x, y = spec
             evas_object_geometry_get(self.obj, NULL, NULL, NULL, &h)
-            evas_object_move(self.obj, x, y - h/2)
+            evas_object_move(self.obj, x, y - h//2)
 
     def left_center_get(self):
         cdef int x, y, h
@@ -985,7 +985,7 @@ cdef class Object(Eo):
     def left_center_set(self, int x, int y):
         cdef int h
         evas_object_geometry_get(self.obj, NULL, NULL, NULL, &h)
-        evas_object_move(self.obj, x, y - h/2)
+        evas_object_move(self.obj, x, y - h//2)
 
     property right_center:
         """The coordinates of the right-center position.
@@ -1002,7 +1002,7 @@ cdef class Object(Eo):
             cdef int x, y, w, h
             x, y = spec
             evas_object_geometry_get(self.obj, NULL, NULL, &w, &h)
-            evas_object_move(self.obj, x - w, y - h/2)
+            evas_object_move(self.obj, x - w, y - h//2)
 
     def right_center_get(self):
         cdef int x, y, w, h
@@ -1011,7 +1011,7 @@ cdef class Object(Eo):
     def right_center_set(self, int x, int y):
         cdef int w, h
         evas_object_geometry_get(self.obj, NULL, NULL, &w, &h)
-        evas_object_move(self.obj, x - w, y - h/2)
+        evas_object_move(self.obj, x - w, y - h//2)
 
     property bottom_left:
         """Object's bottom-left corner coordinates.
@@ -1048,22 +1048,22 @@ cdef class Object(Eo):
         def __get__(self): # replicated to avoid performance hit
             cdef int x, y, w, h
             evas_object_geometry_get(self.obj, &x, &y, &w, &h)
-            return (x + w/2, y + h)
+            return (x + w//2, y + h)
 
         def __set__(self, spec):
             cdef int x, y, w, h
             x, y = spec
             evas_object_geometry_get(self.obj, NULL, NULL, &w, &h)
-            evas_object_move(self.obj, x - w/2, y - h)
+            evas_object_move(self.obj, x - w//2, y - h)
 
     def bottom_center_get(self):
         cdef int x, y, w, h
         evas_object_geometry_get(self.obj, &x, &y, &w, &h)
-        return (x + w/2, y + h)
+        return (x + w//2, y + h)
     def bottom_center_set(self, int x, int y):
         cdef int w, h
         evas_object_geometry_get(self.obj, NULL, NULL, &w, &h)
-        evas_object_move(self.obj, x - w/2, y - h)
+        evas_object_move(self.obj, x - w//2, y - h)
 
     property bottom_right:
         """Object's bottom-right corner coordinates.
@@ -1100,29 +1100,29 @@ cdef class Object(Eo):
         def __get__(self): # replicated to avoid performance hit
             cdef int x, y, w, h, x2, y2
             evas_object_geometry_get(self.obj, &x, &y, &w, &h)
-            x2 = x + w/2
-            y2 = y + h/2
+            x2 = x + w//2
+            y2 = y + h//2
             return (x2, y2)
 
         def __set__(self, spec):
             cdef int x, y, w, h, x2, y2
             x, y = spec
             evas_object_geometry_get(self.obj, NULL, NULL, &w, &h)
-            x2 = x - w/2
-            y2 = y - h/2
+            x2 = x - w//2
+            y2 = y - h//2
             evas_object_move(self.obj, x2, y2)
 
     def center_get(self):
         cdef int x, y, w, h, x2, y2
         evas_object_geometry_get(self.obj, &x, &y, &w, &h)
-        x2 = x + w/2
-        y2 = y + h/2
+        x2 = x + w//2
+        y2 = y + h//2
         return (x2, y2)
     def center_set(self, int x, int y):
         cdef int w, h, x2, y2
         evas_object_geometry_get(self.obj, NULL, NULL, &w, &h)
-        x2 = x - w/2
-        y2 = y - h/2
+        x2 = x - w//2
+        y2 = y - h//2
         evas_object_move(self.obj, x2, y2)
 
     property rect:
@@ -1151,9 +1151,9 @@ cdef class Object(Eo):
             ret._w = w
             ret._h = h
             ret.x1 = x + w
-            ret.cx = x + w/2
+            ret.cx = x + w//2
             ret.y1 = y + h
-            ret.cy = y + h/2
+            ret.cy = y + h//2
             return ret
 
         def __set__(self, spec):
