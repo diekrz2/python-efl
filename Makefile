@@ -42,7 +42,7 @@ uninstall:
 
 .PHONY: doc
 doc:
-	$(PY) -m sphinx doc/ build/docs/
+	$(PY) -m sphinx docs/ build/docs/
 
 
 .PHONY: test

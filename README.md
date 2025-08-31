@@ -84,7 +84,7 @@ packages: python-sphinx, graphviz, python-pygraphviz, libgv-python
 
 To build the docs run:
 ```
-python -m sphinx doc/ build/docs/
+python -m sphinx docs/ build/docs/
 ```
 
 The HTML generated documentation will be available in the folder: `build/docs/`
