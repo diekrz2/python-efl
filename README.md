@@ -41,6 +41,12 @@ NOTE: due to cython+gcc behaviour we highly suggest to build python-efl using cl
 CC=clang python -m build
 ```
 
+If you are building distro packages you will probably need something like this:
+```
+python -m build --wheel --no-isolation
+python -m installer --destdir="${pkgdir}" dist/*.whl
+```
+
 To see more install options:
 ```
 python -m pip install --help
