@@ -1,0 +1,16 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: python-efl
+Source: https://github.com/DaveMDS/python-efl
+
+Files: *
+Copyright: 2007-2022 various contributors (see AUTHORS)
+License: LGPL-3+
+ This package is licensed under the GNU Lesser General Public License,
+ version 3 or (at your option) any later version.
+ .
+ On Debian systems, the full text of the GNU Lesser General Public License
+ version 3 can be found in /usr/share/common-licenses/LGPL-3.
+ 
+ Files: debian/
+ Copyright: 2026 Diego K. <diekrz2@bodhilinux.com>
+ License: GPL-3.0

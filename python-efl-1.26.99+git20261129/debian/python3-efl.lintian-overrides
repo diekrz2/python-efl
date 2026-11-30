@@ -1,0 +1,2 @@
+# Not an upload to Debian: there is no ITP bug to close.
+python3-efl: initial-upload-closes-no-bugs

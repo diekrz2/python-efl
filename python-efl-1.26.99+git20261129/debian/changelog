@@ -1,0 +1,8 @@
+python-efl (1.26.99+git20261129-1) unstable; urgency=low
+
+  * Initial release for Bodhi Linux (not an upload to Debian).
+  * Snapshot of upstream master (1.26.99) built with the system Cython 3.0.
+  * Force the distutils build system (setup.py) to avoid the isolated
+    pyproject build that pins cython==3.1.2.
+
+ -- Diego K. <diekrz2@bodhilinux.com>  Mon, 30 Nov 2026 16:00:00 +0100
