@@ -4,8 +4,7 @@ Debian packaging (`python3-efl`) of an **unmodified snapshot** of
 [python-efl](https://github.com/DaveMDS/python-efl), intended for
 trixie-based distributions that ship EFL 1.28 or newer, such as Bodhi Linux.
 
-All Debian-specific files live in the `debian/` directory on the
-`bodhi8-debian` branch. The upstream sources are not changed; `master` of this
+All Debian-specific files live in the `debian/` directory. The upstream sources are not changed; `master` of this
 fork is kept identical to upstream.
 
 ## What this is
