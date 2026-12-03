@@ -19,7 +19,7 @@ the only adaptation, a one-file patch, is applied at build time from `debian/pat
 | Python | 3.13 | 3.12 |
 | Cython | 3.0.11 | 3.0.8 (`3.0.8-1ubuntu3`) |
 | setuptools | 78.1.1-0.1 | 68.1.2 |
-| libefl-dev | 1.28.99 | 1.28.0 |
+| libefl-dev | 1.28.99 | 1.28.99 |
 
 This package is **not meant for Debian's own EFL packages**. It is built
 against the monolithic `libefl` / `libefl-dev` from the Bodhi repository, and
