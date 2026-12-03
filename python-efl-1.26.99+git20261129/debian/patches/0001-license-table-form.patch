@@ -1,0 +1,18 @@
+Description: Use the table form for project.license
+ setuptools < 77 (e.g. 68.1.2 on Ubuntu noble) does not accept the SPDX string
+ form (PEP 639) nor license-files. Metadata only; no code is changed.
+Author: Diego K. <diekrz2@bodhilinux.com>
+Forwarded: not-needed
+
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -9,8 +9,7 @@
+ requires-python = '>= 3.6'
+ description = 'Python bindings for Enlightenment Foundation Libraries'
+ readme = 'README.md'
+-license = 'LGPL-3.0-only'
+-license-files = ['COPYING', 'COPYING.LESSER']
++license = {text = "LGPL-3.0-only"}
+ keywords = [
+     'efl', 'wrapper', 'binding', 'enlightenment', 'eo', 
+     'evas', 'ecore', 'edje', 'emotion', 'elementary', 'ethumb',

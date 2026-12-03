@@ -4,7 +4,7 @@ Priority: optional
 Maintainer: Diego K. <diekrz2@bodhilinux.com>
 Build-Depends: debhelper-compat (= 13), dh-python, cython3,
  python3-all-dev, python3-setuptools, python3-dbus, python-dbus-dev,
- libefl-dev, pkg-config
+ libefl-dev, liblua5.1-0-dev, pkg-config
 Standards-Version: 4.7.0
 Homepage: https://github.com/DaveMDS/python-efl
 Rules-Requires-Root: no
