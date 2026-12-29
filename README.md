@@ -6,13 +6,11 @@ Debian 13 "trixie" and Ubuntu 24.04 "noble", or any distribution that ships EFL 
 All Debian-specific files live in the `debian/` directory. The upstream sources
 are **not modified**: `master` of this fork is kept identical to upstream, and
 the only adaptation, a one-file patch, is applied at build time from `debian/patches/`
-## Trixie - Noble dependency
 
-| | |
-|---|---|
-| Upstream | python-efl master, version string `1.26.99` (a development snapshot, **not a release**) |
-| Package version | `1.26.99+git20261129-1` |
-| Built and tested with | Debian 13 (trixie) + Moksha, Ubuntu 24.04.05 + Moksha
+## Trixie - Noble dependency
+**Upstream:** python-efl master, version string `1.26.99` (a development snapshot, **not a release**) \
+**Package version:** `1.26.99+git20261129-1` \
+**Built and tested with:** Debian 13 (trixie) + Moksha, Ubuntu 24.04.05 + Moksha
 
 | | Debian 13 (trixie) | Ubuntu 24.04 (noble) |
 |---|---|---|
@@ -69,5 +67,5 @@ touched and the built modules are the same. The license itself is unchanged
 
 python-efl is licensed under the **LGPL-3+**. `COPYING`, `COPYING.LESSER` and
 `AUTHORS` are kept as in upstream, and the packaging in `debian/` uses the same
-license. All credit for python-efl goes to Davide Andreoli and the python-efl
-contributors.
+license. **All credit for python-efl goes to Davide Andreoli and the python-efl
+contributors.**
